@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0c0708;
+  --color-ink-2: #150a0e;
+  --color-ink-3: #1d0e14;
+  --color-maroon-dark: #4a0e1e;
+  --color-maroon: #6a1a30;
+  --color-burgundy: #800f2f;
+  --color-gold: #c9a55c;
+  --color-gold-light: #e9d49c;
+  --color-gold-dim: #8c7340;
+  --color-parchment: #f3ead8;
+  --color-parchment-2: #e7dac0;
+  --color-steel: #5a6472;
+  --color-bone: #e8dfcf;
+
+  --font-display: "Cormorant Garamond", "Times New Roman", serif;
+  --font-serif: "EB Garamond", Georgia, serif;
+  --font-caps: "Cinzel", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  background: var(--color-ink);
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-bone);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-burgundy);
+  color: var(--color-gold-light);
+}
+
+/* Film grain over everything for a printed, tactile finish */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.065;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Victorian damask lattice */
+.damask {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23c9a55c' stroke-width='.6'%3E%3Cpath d='M36 6 C44 18 54 22 66 36 C54 50 44 54 36 66 C28 54 18 50 6 36 C18 22 28 18 36 6Z'/%3E%3Cpath d='M36 22 C40 28 44 32 50 36 C44 40 40 44 36 50 C32 44 28 40 22 36 C28 32 32 28 36 22Z'/%3E%3Ccircle cx='36' cy='36' r='2'/%3E%3Ccircle cx='0' cy='0' r='3'/%3E%3Ccircle cx='72' cy='0' r='3'/%3E%3Ccircle cx='0' cy='72' r='3'/%3E%3Ccircle cx='72' cy='72' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.paper {
+  background-color: var(--color-parchment);
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(255, 255, 255, 0.6), transparent 60%),
+    radial-gradient(ellipse at 100% 100%, rgba(140, 115, 64, 0.18), transparent 55%);
+  color: #2a1a1e;
+}
+
+.text-gilded {
+  background: linear-gradient(105deg, #8c7340 0%, #e9d49c 30%, #c9a55c 50%, #f5e7bf 62%, #8c7340 100%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gild 9s ease-in-out infinite alternate;
+}
+
+@keyframes gild {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+/* Circuit trace drawing and travelling signal pulses */
+.trace {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: draw 3.2s cubic-bezier(0.6, 0, 0.2, 1) forwards;
+}
+
+.pulse {
+  stroke-dasharray: 26 1400;
+  stroke-dashoffset: 1426;
+  animation: travel 5.5s linear infinite;
+}
+
+@keyframes draw {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes travel {
+  to { stroke-dashoffset: 0; }
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeUp 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+
+.spin-slow {
+  animation: spin-slow 60s linear infinite;
+  transform-origin: center;
+}
+
+/* Gold sheen sweep on hover for engraved cards */
+.sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.sheen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%) skewX(-18deg);
+  background: linear-gradient(90deg, transparent, rgba(233, 212, 156, 0.14), transparent);
+  transition: transform 0.85s ease;
+  pointer-events: none;
+}
+
+.sheen:hover::before {
+  transform: translateX(120%) skewX(-18deg);
+}
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-size: 4.8rem;
+  line-height: 0.8;
+  padding: 0.3rem 0.55rem 0 0;
+  color: var(--color-burgundy);
+  font-weight: 600;
+}
+
+/* Subtle horizontal scrollbar styling for mobile filmstrip */
+.filmstrip-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-gold) var(--color-ink);
+}
+.filmstrip-scroll::-webkit-scrollbar {
+  height: 4px;
+}
+.filmstrip-scroll::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+.filmstrip-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--color-gold);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
+}

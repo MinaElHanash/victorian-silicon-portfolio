@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d0e14"/>
+      <stop offset="55%" stop-color="#3a0d1c"/>
+      <stop offset="100%" stop-color="#0c0708"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9d49c"/>
+      <stop offset="50%" stop-color="#c9a55c"/>
+      <stop offset="100%" stop-color="#8c7340"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <path d="M0 780 L190 520 L340 650 L520 430 L690 620 L800 500 L800 1000 L0 1000 Z" fill="#150a0e" opacity="0.85"/>
+  <path d="M0 840 L260 600 L440 720 L630 550 L800 710 L800 1000 L0 1000 Z" fill="#0c0708" opacity="0.92"/>
+  <circle cx="400" cy="360" r="140" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.8"/>
+  <circle cx="400" cy="360" r="122" fill="none" stroke="#c9a55c" stroke-width="1" stroke-dasharray="4 8" opacity="0.55"/>
+  <path d="M400 220 L540 360 L400 500 L260 360 Z" fill="none" stroke="#c9a55c" stroke-width="1.2" opacity="0.45"/>
+  <text x="400" y="382" text-anchor="middle" fill="url(#gold)" font-family="Georgia, serif" font-style="italic" font-size="96">AM</text>
+  <text x="400" y="575" text-anchor="middle" fill="#e9d49c" font-family="Georgia, serif" font-size="28" letter-spacing="8">ALEX MERCER</text>
+  <text x="400" y="618" text-anchor="middle" fill="#c9a55c" font-family="monospace" font-size="16" letter-spacing="4">PORTRAIT PLACEHOLDER</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 680">
+  <defs>
+    <linearGradient id="p6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d0e14"/>
+      <stop offset="55%" stop-color="#4a0e1e"/>
+      <stop offset="100%" stop-color="#0c0708"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="680" fill="url(#p6)"/>
+  <rect x="20" y="20" width="380" height="640" fill="none" stroke="#c9a55c" stroke-width="1" opacity="0.4"/>
+  <circle cx="210" cy="280" r="88" fill="none" stroke="#c9a55c" stroke-width="1.2" opacity="0.5"/>
+  <text x="210" y="294" text-anchor="middle" fill="#e9d49c" font-family="Georgia, serif" font-style="italic" font-size="40">06</text>
+  <text x="210" y="435" text-anchor="middle" fill="#f3ead8" font-family="monospace" font-size="16" letter-spacing="4">SKETCHBOOK</text>
+</svg>

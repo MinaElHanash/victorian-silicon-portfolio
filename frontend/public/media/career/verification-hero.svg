@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d0e14"/>
+      <stop offset="100%" stop-color="#6a1a30"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="640" fill="url(#g)"/>
+  <g stroke="#c9a55c" stroke-width="1.2" opacity="0.28" fill="none">
+    <path d="M0 120 H260 L320 180 H560"/>
+    <path d="M1200 500 H920 L860 440 H620"/>
+    <path d="M140 640 V460 L220 380 H420"/>
+    <path d="M1040 0 V180 L960 260 H760"/>
+    <circle cx="560" cy="180" r="6" fill="#c9a55c"/>
+    <circle cx="620" cy="440" r="6" fill="#c9a55c"/>
+    <rect x="440" y="210" width="320" height="220" stroke-width="1.5"/>
+  </g>
+  <text x="600" y="310" text-anchor="middle" fill="#f3ead8" font-family="Georgia, serif" font-size="40" letter-spacing="8">DIGITAL VERIFICATION</text>
+  <text x="600" y="360" text-anchor="middle" fill="#c9a55c" font-family="monospace" font-size="18" letter-spacing="5">SYSTEMVERILOG · UVM · SVA</text>
+</svg>
