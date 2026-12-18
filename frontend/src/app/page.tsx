@@ -6,6 +6,7 @@ import { motion, useScroll, useSpring, useTransform } from "motion/react";
 import { ArrowUpRight, Mail, MessageSquare } from "lucide-react";
 import { CHAPTER_PORTALS, LIFE_MILESTONES, PROFILE } from "@/data/profile";
 import { Circuitry, Flourish, Frame } from "@/components/Ornaments";
+import { ProjectsSection } from "@/components/ProjectsSection";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 
@@ -372,6 +373,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <ProjectsSection />
     </div>
   );
 }
