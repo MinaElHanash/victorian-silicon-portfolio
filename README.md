@@ -1,5 +1,7 @@
 # Victorian Silicon Portfolio & Digital Twin (Publishable Clone)
 
+**Live:** https://minaelhanash.vercel.app/ - the deployed site this codebase runs.
+
 > **Important Notice:** This repository is a **sanitized, publishable clone** of my actual private personal portfolio (`MinaElHanash/portfolio`). All private photographs, personal PDFs, contact details, and private knowledge base notes have been stripped and replaced with fictional placeholder data (**Alex Mercer**) and themed Victorian Silicon SVG artwork so the codebase, design system, and local RAG architecture can be shared publicly without exposing personal media or documents.
 
 ---
